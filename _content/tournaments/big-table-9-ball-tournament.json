@@ -1,0 +1,19 @@
+{
+  "title": "Big Table 9 Ball Tournament",
+  "published": true,
+  "repeat": "once",
+  "date": "2026-12-26",
+  "doors_time": "10:30",
+  "start_time": "12:00",
+  "photo": "/assets/img/events/img_3256.jpeg",
+  "about": {
+    "title": "Old School Scoring 9 Ball Tournament",
+    "body": "First 32 players only\n$40 Entry Fee\nAlternate Break, Double Elimination, 3 Foul Rule\nOld School Scoring - Masters 5-1, AA 5, A 4, B/C3\n"
+  },
+  "game": "9-Ball",
+  "entry_fee": "$40",
+  "added_money": "$200",
+  "player_limit": "First 32",
+  "contact_name": "Nick Johnson",
+  "contact_phone": "612-449-9987"
+}
